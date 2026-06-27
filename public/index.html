@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BFHL Hierarchy Explorer</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="panel">
+      <h1>BFHL Hierarchy Explorer</h1>
+      <p class="lede">Enter edge strings, call <span>/bfhl</span>, and view the API response below.</p>
+
+      <label for="nodes">Node list</label>
+      <textarea id="nodes" spellcheck="false">A->B, A->C, B->D, C->E, E->F, X->Y, Y->Z, Z->X</textarea>
+
+      <div class="actions">
+        <button id="submitBtn">Submit</button>
+        <button id="loadExample" class="ghost">Load example</button>
+      </div>
+
+      <p id="status" class="status">Ready.</p>
+    </section>
+
+    <section class="panel">
+      <h2>Response</h2>
+      <pre id="response" class="output">{}</pre>
+    </section>
+
+    <section class="panel">
+      <h2>Tree View</h2>
+      <div id="treeView" class="tree-view empty">Submit data to render hierarchies here.</div>
+    </section>
+  </main>
+
+  <script src="/api/config.js"></script>
+
+  <script src="/app.js"></script>
+</body>
+</html>
